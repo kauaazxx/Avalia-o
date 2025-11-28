@@ -1,0 +1,611 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1755864065265
+  modified: 1755864065265
+  description: ""
+collection:
+  - name: Biblioteca
+    meta:
+      id: fld_40cce85d65d64e71931ac5e0c4aed035
+      created: 1756466402356
+      modified: 1756466402356
+      sortKey: -1756466402356
+      description: ""
+    children:
+      - name: Usuarios
+        meta:
+          id: fld_c050743650f542689f35b43e3ed3d29e
+          created: 1756466457220
+          modified: 1756488776292
+          sortKey: -1756466457220
+          description: ""
+      - name: Livros
+        meta:
+          id: fld_f76fee36eaa7409ea0435f7fb7542d95
+          created: 1756488618884
+          modified: 1756488771646
+          sortKey: -1756488618884
+          description: ""
+  - name: Escola
+    meta:
+      id: fld_32f1b076ebd348aab3418ebb66f15a74
+      created: 1757077855526
+      modified: 1757077855526
+      sortKey: -1757077855526
+      description: ""
+    children:
+      - name: Professores
+        meta:
+          id: fld_08f3148d1b394fb6a8fbf53bf9c286d6
+          created: 1757077926919
+          modified: 1757077926919
+          sortKey: -1757077926919
+          description: ""
+      - name: Disciplinas
+        meta:
+          id: fld_96dc6e3ca78542cb87399e2d5e7fa05a
+          created: 1757077961545
+          modified: 1757077961545
+          sortKey: -1757077961545
+          description: ""
+      - name: Turmas
+        meta:
+          id: fld_98c930b78e644260903e86649c549926
+          created: 1757077980527
+          modified: 1757079782841
+          sortKey: -1757077980528
+          description: ""
+      - name: Possui
+        meta:
+          id: fld_dc934dc4ab8a4c27bc136552c06c28f9
+          created: 1757077991004
+          modified: 1757077991004
+          sortKey: -1757077991004
+          description: ""
+  - name: "Loja Prova "
+    meta:
+      id: fld_2c5111c37eaf4ab49e031c3dcd6ffff0
+      created: 1758286595168
+      modified: 1758286595168
+      sortKey: -1758286595168
+      description: ""
+    children:
+      - name: Clientes
+        meta:
+          id: fld_6c8ffc2828b04b28a12402e24c2e3074
+          created: 1758286787162
+          modified: 1758286787162
+          sortKey: -1758286787162
+          description: ""
+      - name: Pedidos
+        meta:
+          id: fld_a53b9354536c41f1aa0f25a8132c15ed
+          created: 1758286804172
+          modified: 1758286804172
+          sortKey: -1758286804172
+          description: ""
+      - name: Produtos
+        meta:
+          id: fld_7ab591efd55c473481ced2b9fe771d13
+          created: 1758286814740
+          modified: 1758286814740
+          sortKey: -1758286814740
+          description: ""
+  - name: Locadora
+    meta:
+      id: fld_0ba60dfc949b44ae9842e49b8cfa35d3
+      created: 1758893365518
+      modified: 1758893365518
+      sortKey: -1758893365518
+      description: ""
+  - name: Restaurante
+    meta:
+      id: fld_a83911eb06aa47eeb588ce3487684b12
+      created: 1759517924014
+      modified: 1759517924014
+      sortKey: -1759517924014
+      description: ""
+  - name: teste
+    meta:
+      id: fld_97cc7a6c730845d2add098739b66c04c
+      created: 1760705957192
+      modified: 1760705957192
+      sortKey: -1760705957192
+      description: ""
+  - name: "BACK AND Persona "
+    meta:
+      id: fld_61f493ef64ba4ec385ce304ee898aa78
+      created: 1761074201162
+      modified: 1761074201162
+      sortKey: -1761074201162
+      description: ""
+    children:
+      - name: PROFESSORES
+        meta:
+          id: fld_0a423abd30384ab4a846424b308bbc61
+          created: 1761074236742
+          modified: 1761074236742
+          sortKey: -1761074236742
+          description: ""
+      - name: COORDENADORES
+        meta:
+          id: fld_579c4ff8bc9b48788b3a3aff8ba88f35
+          created: 1761074247641
+          modified: 1761074247641
+          sortKey: -1761074247641
+          description: ""
+      - name: ATIVIDADES
+        meta:
+          id: fld_c61c418908774828baf1f6f87553f6c2
+          created: 1761074280367
+          modified: 1761074280367
+          sortKey: -1761074280367
+          description: ""
+      - name: ALUNOS
+        meta:
+          id: fld_2f70d146c54d4551a8da28ffdd462495
+          created: 1761074290272
+          modified: 1761074290272
+          sortKey: -1761074290272
+          description: ""
+      - name: RESPONSAVEIS
+        meta:
+          id: fld_a10fedc87d1941e9abb1a607583c98f4
+          created: 1761074314780
+          modified: 1761074314780
+          sortKey: -1761074314780
+          description: ""
+  - name: Avaliação 28-11
+    meta:
+      id: fld_1087f23997924a6bb080077981884c46
+      created: 1764337155213
+      modified: 1764337155213
+      sortKey: -1764337155213
+      description: ""
+    children:
+      - name: Aluno
+        meta:
+          id: fld_b99a3f9ffd3d438986daebd29f9b54ce
+          created: 1764337719684
+          modified: 1764337719684
+          sortKey: -1764337719684
+          description: ""
+        children:
+          - url: http://localhost:3000/aluno
+            name: Total Gasto
+            meta:
+              id: req_e5b3894ff3f8449fa40a068c1ce485bb
+              created: 1764337752606
+              modified: 1764340000666
+              isPrivate: false
+              description: ""
+              sortKey: -1764337752606
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: " http://localhost:3000/alunos/3"
+            name: Excluir
+            meta:
+              id: req_90134902e86448e6966a44c138c6caf0
+              created: 1764337755069
+              modified: 1764340047289
+              isPrivate: false
+              description: ""
+              sortKey: -1764337755069
+            method: DELETE
+            headers:
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/alunos
+            name: Atualizar
+            meta:
+              id: req_71673d8f69e74250a16a22a0b327339a
+              created: 1764337759283
+              modified: 1764343754329
+              isPrivate: false
+              description: ""
+              sortKey: -1764337759283
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                  "id": 1,
+                  "nome": "Claudio jon",
+                  "idade": 17,
+                  "serie": "1 ano A"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/aluno
+            name: Listar
+            meta:
+              id: req_e4df4bf689864872a4eed54e75df33c5
+              created: 1764337761085
+              modified: 1764338399396
+              isPrivate: false
+              description: ""
+              sortKey: -1764337761085
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: POST http://localhost:3000/alunos
+            name: Cadastrar
+            meta:
+              id: req_9cfe02b92b794b41800eb96f8d56c89d
+              created: 1764337763089
+              modified: 1764343843309
+              isPrivate: false
+              description: ""
+              sortKey: -1764337763089
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                  "nome": "Aldemir Gaucho",
+                  "serie": "9 ano",
+                  "turno": "Manhã"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Lanche
+        meta:
+          id: fld_516539e94aac40a3b641dd95b148e69c
+          created: 1764337737903
+          modified: 1764337737903
+          sortKey: -1764337737903
+          description: ""
+        children:
+          - url: http://localhost:3000/lanche/faturamento
+            name: Total Faturado
+            meta:
+              id: req_d4b1d50e46b446beb417cd5ca443d333
+              created: 1764337868326
+              modified: 1764343572736
+              isPrivate: false
+              description: ""
+              sortKey: -1764337868326
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/lanches/1
+            name: Excluir
+            meta:
+              id: req_b992a897ec6f4ddfb3a8c3503c9cb0b9
+              created: 1764337870606
+              modified: 1764343587170
+              isPrivate: false
+              description: ""
+              sortKey: -1764337870606
+            method: DELETE
+            headers:
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/lanches
+            name: Atualizar
+            meta:
+              id: req_3c8ff0efa03b4c54b16a506b633ff433
+              created: 1764337872628
+              modified: 1764343612191
+              isPrivate: false
+              description: ""
+              sortKey: -1764337872628
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                  "id": 1,
+                  "nome": "Coxinha Especial",
+                  "preco": 10.00
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/lanche
+            name: Listar
+            meta:
+              id: req_695365fbaa184c82813cdc672a07fed4
+              created: 1764337874485
+              modified: 1764338380040
+              isPrivate: false
+              description: ""
+              sortKey: -1764337874485
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/lanches
+            name: Cadastrar
+            meta:
+              id: req_8442a6dc17c3475e9fb9641d4a4c8ce3
+              created: 1764337876259
+              modified: 1764343647740
+              isPrivate: false
+              description: ""
+              sortKey: -1764337876259
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                  "nome": "Coxinha",
+                  "preco": 8.50
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Pedido
+        meta:
+          id: fld_cebe41ce29a1406cbc9c45c5f921daaa
+          created: 1764337746579
+          modified: 1764337746579
+          sortKey: -1764337746579
+          description: ""
+        children:
+          - url: http://localhost:3000/pedido/produto
+            name: "Total "
+            meta:
+              id: req_d2496bdfb30a44ac91acbf3dd515217e
+              created: 1764337944003
+              modified: 1764343538573
+              isPrivate: false
+              description: ""
+              sortKey: -1764337944003
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/pedidos/2
+            name: Excluir
+            meta:
+              id: req_39e096e54bd84a6cb60538dbb8784ec3
+              created: 1764337947464
+              modified: 1764343515787
+              isPrivate: false
+              description: ""
+              sortKey: -1764337947464
+            method: DELETE
+            headers:
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/pedidos
+            name: Atualizar
+            meta:
+              id: req_b881ac615d604ad79420ed8bdd639f53
+              created: 1764337949578
+              modified: 1764343494872
+              isPrivate: false
+              description: ""
+              sortKey: -1764337949578
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                  "id": 1,
+                  "id_aluno": 1,
+                  "id_lanche": 2,
+                  "quantidade": 3
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/pedidos
+            name: Listar
+            meta:
+              id: req_2d1daaae57924393ba0d8bc70610682c
+              created: 1764337951536
+              modified: 1764342109082
+              isPrivate: false
+              description: ""
+              sortKey: -1764337951536
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/pedidos
+            name: Cadastrar
+            meta:
+              id: req_6e61a1a42923495fba466a21909edc67
+              created: 1764337953355
+              modified: 1764343427010
+              isPrivate: false
+              description: ""
+              sortKey: -1764337953355
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                		"id_aluno": 5,
+                		"id_lanche": 2,
+                		"quantidade": 2
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1756466018284
+    modified: 1756466018284
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1756466018120
+    modified: 1756466018120
+    isPrivate: false
